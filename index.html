@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#6d4aff">
+<title>EnjoyHub — Share your world</title>
+<style>
+:root{--purple:#6d4aff;--ink:#17152b;--muted:#77758b;--line:#eeedf5;--bg:#f7f6fb}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:var(--bg);color:var(--ink)}
+header{height:64px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 max(16px,calc((100% - 1080px)/2));position:sticky;top:0;z-index:5}
+.brand{font-weight:900;font-size:23px;letter-spacing:-1px;color:var(--purple)}.brand span{color:#ff6ca8}
+.search{border:1px solid var(--line);background:#f8f7fc;border-radius:22px;padding:10px 15px;width:min(38vw,330px);outline:none}
+.avatar{width:36px;height:36px;border-radius:50%;background:linear-gradient(135deg,#ff8cc6,#7054ff);display:grid;place-items:center;color:#fff;font-weight:800}
+.layout{max-width:1080px;margin:24px auto;padding:0 16px;display:grid;grid-template-columns:220px minmax(0,1fr) 230px;gap:22px}
+.panel,.card{background:#fff;border:1px solid var(--line);border-radius:16px}
+.sidebar{padding:14px;height:max-content;position:sticky;top:84px}.nav{display:flex;align-items:center;gap:12px;padding:12px;border-radius:11px;color:#55536a;font-weight:650;cursor:pointer}.nav.active,.nav:hover{background:#f1edff;color:var(--purple)}
+h3{font-size:15px;margin:0 0 12px}.side-note{padding:16px;color:var(--muted);font-size:12px;line-height:1.5}
+main{min-width:0}.stories{display:flex;gap:13px;padding:15px;overflow:auto;margin-bottom:16px}.story{min-width:62px;text-align:center;font-size:11px;color:var(--muted)}.ring{width:54px;height:54px;padding:3px;border-radius:50%;margin:0 auto 6px;background:linear-gradient(135deg,#ff65a6,#7652ff)}.ring div{height:100%;border-radius:50%;border:2px solid white;background:#eee8ff;display:grid;place-items:center;font-size:21px}
+.composer{padding:15px;margin-bottom:16px}.compose-row{display:flex;gap:10px;align-items:center}.compose-row input{flex:1;border:0;background:#f7f6fb;padding:13px;border-radius:24px;outline:none}.primary{background:var(--purple);color:white;border:0;border-radius:22px;padding:10px 17px;font-weight:750;cursor:pointer}.post{margin-bottom:16px;overflow:hidden}.post-head{display:flex;align-items:center;gap:10px;padding:14px}.post-user{font-weight:750;font-size:14px}.post-time{font-size:11px;color:var(--muted);margin-top:2px}.dots{margin-left:auto;color:var(--muted)}.post-image{height:270px;display:grid;place-items:center;background:linear-gradient(135deg,#e7ddff,#ffdce9);font-size:68px}.post-image.two{background:linear-gradient(135deg,#d9f4ef,#dce4ff)}.post-image.three{background:linear-gradient(135deg,#ffe6bd,#ffcbd9)}.post-body{padding:0 15px 14px;font-size:14px;line-height:1.5}.actions{display:flex;gap:18px;padding:0 15px 13px;color:#625f76}.action{border:0;background:none;color:inherit;font-size:14px;cursor:pointer;padding:4px 0}.action.liked{color:#ef4c85}.right{padding:16px;height:max-content}.profile-mini{display:flex;align-items:center;gap:10px;margin-bottom:16px}.muted{color:var(--muted);font-size:12px}.suggest{display:flex;align-items:center;gap:9px;margin:14px 0;font-size:13px}.suggest button{margin-left:auto;border:0;background:none;color:var(--purple);font-weight:750}.footer{font-size:11px;color:#aaa7b7;line-height:1.8;margin-top:20px}
+.modal-back{position:fixed;inset:0;background:#17152b88;display:none;align-items:center;justify-content:center;padding:18px;z-index:10}.modal{background:#fff;border-radius:18px;padding:20px;width:min(440px,100%)}.modal input,.modal textarea{width:100%;border:1px solid var(--line);border-radius:10px;padding:12px;margin:8px 0 12px;font:inherit}.modal textarea{min-height:90px;resize:vertical}.modal-actions{display:flex;justify-content:flex-end;gap:9px}.secondary{background:#f1eff7;border:0;border-radius:20px;padding:10px 16px;cursor:pointer}
+.notice{background:#fff7e8;border:1px solid #ffe4b5;color:#79531b;border-radius:12px;padding:12px;font-size:12px;line-height:1.5;margin-bottom:14px}
+@media(max-width:850px){.layout{grid-template-columns:1fr;max-width:620px;margin:14px auto}.sidebar,.right{display:none}.search{width:42vw}.post-image{height:230px}}
+@media(min-width:851px){.mobile-nav{display:none}}
+</style>
+</head>
+<body>
+<header><div class="brand">Enjoy<span>Hub</span></div><input class="search" placeholder="Search EnjoyHub"><div class="avatar">E</div></header>
+<div class="layout">
+<aside class="panel sidebar">
+<div class="nav active">⌂ <span>Home</span></div><div class="nav">▶ <span>Reels</span></div><div class="nav">✉ <span>Messages</span></div><div class="nav">♧ <span>Friends</span></div><div class="nav">♡ <span>Notifications</span></div><div class="nav">☻ <span>Profile</span></div>
+<div class="side-note">Share your world.<br><b>Enjoy your life.</b></div>
+</aside>
+<main>
+<div class="notice"><b>Welcome to EnjoyHub!</b> This is your first working demo. Posts are saved only in this browser on this device.</div>
+<section class="panel stories">
+<div class="story"><div class="ring"><div>＋</div></div>Your story</div>
+<div class="story"><div class="ring"><div>😎</div></div>Rahul</div><div class="story"><div class="ring"><div>🌸</div></div>Priya</div><div class="story"><div class="ring"><div>🎧</div></div>Aman</div><div class="story"><div class="ring"><div>🏏</div></div>Neha</div><div class="story"><div class="ring"><div>🚀</div></div>Vikas</div>
+</section>
+<section class="panel composer"><div class="compose-row"><div class="avatar">E</div><input id="quickText" placeholder="What's happening? Share a post..."><button class="primary" onclick="openModal()">Post</button></div></section>
+<div id="feed">
+<article class="card post"><div class="post-head"><div class="avatar">R</div><div><div class="post-user">Rahul Sharma</div><div class="post-time">2 hours ago · Public</div></div><div class="dots">•••</div></div><div class="post-image">🌄</div><div class="post-body">A new day, a new beginning. Keep smiling and enjoy every moment! ✨</div><div class="actions"><button class="action" onclick="like(this)">♡ <span>24</span> Likes</button><button class="action" onclick="comment(this)">♧ Comment</button><button class="action" onclick="sharePost()">↗ Share</button></div></article>
+<article class="card post"><div class="post-head"><div class="avatar">P</div><div><div class="post-user">Priya Verma</div><div class="post-time">5 hours ago · Public</div></div><div class="dots">•••</div></div><div class="post-image two">☕🌿</div><div class="post-body">Little moments make the biggest memories. 💜</div><div class="actions"><button class="action" onclick="like(this)">♡ <span>18</span> Likes</button><button class="action" onclick="comment(this)">♧ Comment</button><button class="action" onclick="sharePost()">↗ Share</button></div></article>
+</div>
+</main>
+<aside class="panel right"><div class="profile-mini"><div class="avatar">E</div><div><b style="font-size:13px">Your EnjoyHub</b><div class="muted">Make connections</div></div></div><h3>People you may know</h3><div class="suggest"><div class="avatar">A</div><span>Aman Kumar</span><button>Follow</button></div><div class="suggest"><div class="avatar">N</div><span>Neha Singh</span><button>Follow</button></div><div class="suggest"><div class="avatar">V</div><span>Vikas Raj</span><button>Follow</button></div><div class="footer">About · Help · Privacy · Terms<br>© 2026 EnjoyHub</div></aside>
+</div>
+<div class="modal-back" id="modal"><div class="modal"><h3>Create a post</h3><input id="postName" placeholder="Your name" value="EnjoyHub User"><textarea id="postText" placeholder="Write something to share..."></textarea><div class="modal-actions"><button class="secondary" onclick="closeModal()">Cancel</button><button class="primary" onclick="addPost()">Publish</button></div></div></div>
+<script>
+function openModal(){document.getElementById('modal').style.display='flex';document.getElementById('postText').focus()}
+function closeModal(){document.getElementById('modal').style.display='none'}
+function like(btn){let n=btn.querySelector('span');if(btn.classList.toggle('liked')){btn.firstChild.textContent='♥ ';n.textContent=+n.textContent+1}else{btn.firstChild.textContent='♡ ';n.textContent=Math.max(0,+n.textContent-1)}}
+function comment(btn){let c=prompt('Write your comment:');if(c){btn.textContent='♧ Commented';alert('Comment added in this demo: '+c)}}
+function sharePost(){if(navigator.share){navigator.share({title:'EnjoyHub',text:'Check out this post on EnjoyHub!'})}else{alert('EnjoyHub post is ready to share!')}}
+function addPost(){let name=document.getElementById('postName').value.trim()||'EnjoyHub User';let content=document.getElementById('postText').value.trim();if(!content){alert('Please write something first.');return}
+let article=document.createElement('article');article.className='card post';let safeName=name.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));let safeText=content.replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));article.innerHTML='<div class="post-head"><div class="avatar">E</div><div><div class="post-user">'+safeName+'</div><div class="post-time">Just now · Public</div></div><div class="dots">•••</div></div><div class="post-image three">💬</div><div class="post-body">'+safeText+'</div><div class="actions"><button class="action" onclick="like(this)">♡ <span>0</span> Likes</button><button class="action" onclick="comment(this)">♧ Comment</button><button class="action" onclick="sharePost()">↗ Share</button></div>';document.getElementById('feed').prepend(article);document.getElementById('postText').value='';closeModal();window.scrollTo({top:0,behavior:'smooth'})}
+document.getElementById('quickText').addEventListener('keydown',e=>{if(e.key==='Enter')openModal()});
+</script>
+</body></html>
